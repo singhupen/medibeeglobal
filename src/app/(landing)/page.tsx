@@ -16,7 +16,7 @@ const organizationJsonLd = {
   url: SITE_URL,
   logo: `${SITE_URL}/logo-transparent.png`,
   description:
-    'Medibeeglobal connects Cambodian patients with JCI-accredited hospitals in India for cancer treatment, cardiac surgery, organ transplants, IVF, and orthopedics — with Khmer-speaking case managers, direct hospital billing, and end-to-end travel coordination.',
+    'Medibeeglobal connects patients across borders with JCI-accredited international hospitals globally for cancer treatment, cardiac surgery, organ transplants, IVF, and orthopedics — with multilingual case managers, direct hospital billing, and end-to-end travel coordination.',
   address: {
     '@type': 'PostalAddress',
     streetAddress: '#111, St. 09B, Thmorda Village, Sangkat Kontouk, Khan Kombol',

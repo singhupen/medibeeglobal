@@ -9,7 +9,7 @@ export const themeConfig = {
     name: 'Medibeeglobal',
     fullName: 'Medibeeglobal',
     tagline: 'Our Vision, Your Care.',
-    description: "We're building a trusted healthcare journey platform that connects Cambodian patients with India's leading hospitals.",
+    description: "We're building a trusted global healthcare journey platform that connects patients worldwide with leading international hospitals.",
     logo: {
       src: '/logo-transparent.png',
       light: '/logo-transparent.png',

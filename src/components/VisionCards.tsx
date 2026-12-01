@@ -62,7 +62,7 @@ export default function VisionCards() {
             Why We Are Building Medibeeglobal
           </h2>
           <p className="text-gray-600 text-base sm:text-lg leading-relaxed">
-            Addressing real patient hurdles with a transparent, coordinated healthcare bridge between Cambodia and India.
+            Addressing real patient hurdles with a transparent, coordinated international healthcare bridge across global medical destinations.
           </p>
         </div>
 

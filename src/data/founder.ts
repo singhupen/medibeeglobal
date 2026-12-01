@@ -57,7 +57,7 @@ export const founderPageContent: FounderPageContent = {
   heading: 'Meet the Visionary Behind',
   headingHighlight: 'Medibeeglobal.',
   subtitle:
-    'Guided by compassion, clinical transparency, and cross-border dedication—helping Cambodian families access trusted medical care in India with clarity and dignity.',
+    'Guided by compassion, clinical transparency, and cross-border dedication—helping patients and families access trusted international medical care with clarity and dignity.',
   pillarsHeading: 'Our Founding Principles',
   pillarsSubheading:
     'Every patient partnership is built on direct accountability, clear communication, and zero hidden margins.',
@@ -70,7 +70,7 @@ export const founderPageContent: FounderPageContent = {
     {
       title: 'Direct Hospital Transparency',
       description:
-        'Patients settle treatment costs directly with JCI & NABH accredited hospitals in India—no inflated bills or hidden broker fees.',
+        'Patients settle treatment costs directly with JCI & internationally accredited hospitals—no inflated bills or hidden broker fees.',
     },
     {
       title: 'End-to-End Human Support',
@@ -90,15 +90,15 @@ export const foundersData: Founder[] = [
     id: 'founder-medibeeglobal',
     name: 'Founder & Managing Director',
     role: 'Founder & Chief Executive Officer, Medibeeglobal',
-    tagline: 'Building a trusted Cambodia–India healthcare bridge',
+    tagline: 'Building a trusted global healthcare bridge',
     badge: 'Founder & Leadership',
     // Place your founder image in /public/founder/... and update the path below (e.g. '/founder/profile.jpg')
     image: '',
     shortBio:
-      'Medibeeglobal was established with a clear purpose: to remove confusion, language barriers, and hidden costs for Cambodian families seeking life-saving specialty treatment in India.',
+      'Medibeeglobal was established with a clear purpose: to remove confusion, language barriers, and hidden costs for patients and families seeking life-saving specialty treatment internationally.',
     fullBio: [
-      'After witnessing how difficult it can be for patients to navigate overseas hospital selections, medical visa paperwork, and post-surgical follow-ups alone, our founder set out to create a single, dependable point of coordination between Cambodia and India’s top accredited hospitals.',
-      'Working closely with senior specialists across Delhi NCR, Bengaluru, Mumbai, and Chennai alongside our dedicated Khmer-speaking care team in Phnom Penh, Medibeeglobal ensures every family receives clear treatment estimates, verified doctor opinions, and compassionate accompaniment at every step.',
+      'After witnessing how difficult it can be for patients to navigate overseas hospital selections, medical visa paperwork, and post-surgical follow-ups alone, our founder set out to create a single, dependable point of coordination connecting patients with premier accredited hospitals globally.',
+      'Working closely with senior international specialists alongside our dedicated multilingual care team, Medibeeglobal ensures every family receives clear treatment estimates, verified doctor opinions, and compassionate accompaniment at every step.',
     ],
     quote:
       'When a family is facing a critical health decision abroad, they deserve clarity, honesty, and someone standing beside them from the very first call until full recovery back home.',
@@ -112,15 +112,15 @@ export const foundersData: Founder[] = [
       'Patient & Family Advocacy',
     ],
     achievements: [
-      'Established direct coordination channels with premier JCI & NABH accredited Indian hospitals',
-      'Championed 100% direct hospital billing with zero middleman markups for Cambodian patients',
-      'Built an end-to-end support network covering medical visas, travel, Khmer translation & tele-follow-up',
+      'Established direct coordination channels with premier JCI & internationally accredited hospitals',
+      'Championed 100% direct hospital billing with zero middleman markups for international patients',
+      'Built an end-to-end support network covering medical visas, travel, multilingual translation & tele-follow-up',
     ],
     contact: {
       phone: PHONE_NUMBER,
       whatsapp: PHONE_NUMBER,
       email: themeConfig.brand.contact.email,
-      location: 'Phnom Penh, Cambodia & India Partner Network',
+      location: 'Phnom Penh, Cambodia & Global Partner Network',
     },
     socials: {
       linkedin: SOCIAL_LINKS.linkedin || undefined,

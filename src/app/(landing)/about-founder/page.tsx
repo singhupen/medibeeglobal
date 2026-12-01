@@ -7,13 +7,13 @@ import { foundersData } from '@/data/founder';
 export const metadata: Metadata = {
   title: 'About Founder — Leadership & Vision | Medibeeglobal',
   description:
-    'Meet the founder behind Medibeeglobal. Learn about our leadership vision, background, and commitment to transparent Cambodia-to-India cross-border medical care.',
+    'Meet the founder behind Medibeeglobal. Learn about our leadership vision, background, and commitment to transparent global cross-border medical care.',
   keywords: [
     'Medibeeglobal founder',
     'about founder Medibeeglobal',
-    'Cambodia India medical tourism leadership',
+    'global medical tourism leadership',
     'Medibeeglobal CEO',
-    'healthcare coordination Cambodia',
+    'international healthcare coordination',
   ],
   alternates: {
     canonical: '/about-founder',

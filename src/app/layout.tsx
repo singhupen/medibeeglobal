@@ -15,11 +15,11 @@ const plusJakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Medibeeglobal — Trusted Medical Tourism from Cambodia to India",
+    default: "Medibeeglobal — Trusted Global Medical Tourism & Care Coordination",
     template: "%s | Medibeeglobal",
   },
   description:
-    "Medibeeglobal connects Cambodian patients with JCI-accredited hospitals in India for cancer treatment, cardiac surgery, organ transplants, IVF, and orthopedics — with Khmer-speaking case managers, direct hospital billing, and end-to-end travel coordination.",
+    "Medibeeglobal connects patients worldwide with JCI-accredited international hospitals for cancer treatment, cardiac surgery, organ transplants, IVF, and orthopedics — with multilingual case managers, direct hospital billing, and end-to-end travel coordination.",
   authors: [{ name: "Medibeeglobal", url: SITE_URL }],
   creator: "Medibeeglobal",
   publisher: "Medibeeglobal",
@@ -42,23 +42,23 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: SITE_URL,
     siteName: "Medibeeglobal",
-    title: "Medibeeglobal — Trusted Medical Tourism from Cambodia to India",
+    title: "Medibeeglobal — Trusted Global Medical Tourism & Care Coordination",
     description:
-      "Medibeeglobal connects Cambodian patients with JCI-accredited hospitals in India. Cardiac surgery, oncology, transplants, IVF — with Khmer-speaking case managers and direct hospital billing.",
+      "Medibeeglobal connects patients worldwide with JCI-accredited international hospitals. Cardiac surgery, oncology, transplants, IVF — with multilingual case managers and direct hospital billing.",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Medibeeglobal — Medical Tourism Cambodia to India",
+        alt: "Medibeeglobal — Global Medical Tourism & Care Coordination",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Medibeeglobal — Trusted Medical Tourism from Cambodia to India",
+    title: "Medibeeglobal — Trusted Global Medical Tourism & Care Coordination",
     description:
-      "Medibeeglobal connects Cambodian patients with JCI-accredited hospitals in India for cancer, cardiac surgery, transplants, IVF and more.",
+      "Medibeeglobal connects patients worldwide with JCI-accredited international hospitals for cancer, cardiac surgery, transplants, IVF and more.",
     images: ["/og-image.png"],
     creator: "@medibeeglobal",
   },

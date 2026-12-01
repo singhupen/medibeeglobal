@@ -15,7 +15,7 @@ export default function Testimonials() {
             What Our Patients Say
           </h2>
           <p className="text-base sm:text-lg text-gray-600 leading-relaxed">
-            Patients who trusted Medibeeglobal for their specialized treatment in India.
+            Patients who trusted Medibeeglobal for their specialized international treatment.
           </p>
         </div>
 
