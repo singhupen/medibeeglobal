@@ -1,4 +1,4 @@
-import { PHONE_NUMBER, SOCIAL_LINKS } from '@/lib/config';
+import { SOCIAL_LINKS } from '@/lib/config';
 import { themeConfig } from '@/lib/theme';
 
 export interface FounderSocials {
@@ -87,24 +87,23 @@ export const founderPageContent: FounderPageContent = {
  */
 export const foundersData: Founder[] = [
   {
-    id: 'founder-medibeeglobal',
-    name: 'Founder & Managing Director',
-    role: 'Founder & Chief Executive Officer, Medibeeglobal',
+    id: 'nhean-saroem',
+    name: 'NHEAN SAROEM',
+    role: 'Director, Medibeeglobal',
     tagline: 'Building a trusted global healthcare bridge',
-    badge: 'Founder & Leadership',
-    // Place your founder image in /public/founder/... and update the path below (e.g. '/founder/profile.jpg')
-    image: '',
+    badge: 'Director & Leadership',
+    image: '/founder/Nhean-Saroem.jpeg',
     shortBio:
       'Medibeeglobal was established with a clear purpose: to remove confusion, language barriers, and hidden costs for patients and families seeking life-saving specialty treatment internationally.',
     fullBio: [
-      'After witnessing how difficult it can be for patients to navigate overseas hospital selections, medical visa paperwork, and post-surgical follow-ups alone, our founder set out to create a single, dependable point of coordination connecting patients with premier accredited hospitals globally.',
+      'After witnessing how difficult it can be for patients to navigate overseas hospital selections, medical visa paperwork, and post-surgical follow-ups alone, our leadership set out to create a single, dependable point of coordination connecting patients with premier accredited hospitals globally.',
       'Working closely with senior international specialists alongside our dedicated multilingual care team, Medibeeglobal ensures every family receives clear treatment estimates, verified doctor opinions, and compassionate accompaniment at every step.',
     ],
     quote:
       'When a family is facing a critical health decision abroad, they deserve clarity, honesty, and someone standing beside them from the very first call until full recovery back home.',
     experience: 'Cross-Border Healthcare & Patient Advocacy',
     education: 'International Healthcare Coordination & Management',
-    languages: ['English', 'Khmer', 'Hindi'],
+    languages: ['English', 'Khmer'],
     expertise: [
       'Cross-Border Medical Coordination',
       'JCI Hospital Partnerships',
@@ -117,8 +116,8 @@ export const foundersData: Founder[] = [
       'Built an end-to-end support network covering medical visas, travel, multilingual translation & tele-follow-up',
     ],
     contact: {
-      phone: PHONE_NUMBER,
-      whatsapp: PHONE_NUMBER,
+      phone: '(+855)10 707 404',
+      whatsapp: '(+855)10 707 404',
       email: themeConfig.brand.contact.email,
       location: 'Phnom Penh, Cambodia & Global Partner Network',
     },

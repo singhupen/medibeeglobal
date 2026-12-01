@@ -153,7 +153,7 @@ function FounderContactBlock({
         <div className="space-y-2.5 text-sm">
           {contact?.phone && (
             <a
-              href={`tel:${contact.phone.replace(/\s+/g, '')}`}
+              href={`tel:${contact.phone.replace(/[^0-9+]/g, '')}`}
               className="flex items-center gap-2.5 text-gray-700 hover:text-primary-600 transition-colors group/link"
             >
               <span className="w-8 h-8 rounded-lg bg-primary-50 text-primary-600 flex items-center justify-center flex-shrink-0 group-hover/link:bg-primary-100 transition-colors">
