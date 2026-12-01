@@ -14,6 +14,7 @@ interface QuickLinkItem {
 const quickLinks: QuickLinkItem[] = [
   { label: 'Home', href: '/' },
   { label: 'About Us', href: '/about' },
+  { label: 'About Founder', href: '/about-founder' },
   { label: 'Doctors & Specialists', href: '/doctors' },
   { label: 'Partner Hospitals', href: '/hospitals' },
   { label: 'Treatments', href: '/specialties' },

@@ -9,6 +9,7 @@ import TopBar from '@/components/TopBar';
 
 const navLinks = [
   { label: 'About', href: '/about' },
+  { label: 'About Founder', href: '/about-founder' },
   { label: 'Hospitals', href: '/hospitals' },
   { label: 'Doctors', href: '/doctors' },
   { label: 'Treatments', href: '/specialties' },
@@ -64,7 +65,7 @@ export default function Navbar() {
           </div>
 
           {/* Desktop Navigation - All routes displayed on desktop viewports */}
-          <div className="hidden xl:flex items-center justify-end flex-1 gap-1.5 xl:gap-2.5 2xl:gap-3.5">
+          <div className="hidden xl:flex items-center justify-end flex-1 gap-1 xl:gap-1.5 2xl:gap-3">
             {navLinks.map((link) => {
               const isActive = pathname === link.href;
               return (
