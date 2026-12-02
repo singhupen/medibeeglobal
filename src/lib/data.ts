@@ -115,7 +115,7 @@ export const journeySteps: JourneyStep[] = [
     title: "Medical Review",
     short: "Your case is reviewed by our medical team.",
     detail:
-      "Our medical team reviews your records, imaging, and pathology reports. We consult with specialist doctors in India to determine the most appropriate treatment pathway for your condition.",
+      "Our medical team reviews your records, imaging, and pathology reports. We consult with leading international specialist doctors to determine the most appropriate treatment pathway for your condition.",
   },
   {
     icon: Building2,
@@ -134,16 +134,16 @@ export const journeySteps: JourneyStep[] = [
   {
     icon: Hospital,
     title: "Treatment",
-    short: "Coordinated care at partner hospital in India.",
+    short: "Coordinated care at global partner hospitals.",
     detail:
-      "Upon arrival, our India-based team meets you at the airport, accompanies you to the hospital, assists with admission, and stays in contact throughout your treatment to ensure everything goes smoothly.",
+      "Upon arrival, our international on-ground team meets you at the airport, accompanies you to the hospital, assists with admission, and stays in contact throughout your treatment to ensure everything goes smoothly.",
   },
   {
     icon: CalendarCheck,
     title: "Follow-up",
     short: "Post-treatment check-ins and support.",
     detail:
-      "After you return to Cambodia, we schedule follow-up consultations with your Indian doctors via telemedicine, coordinate local lab tests, and check in regularly to support your recovery at home.",
+      "After you return home, we schedule follow-up consultations with your international doctors via telemedicine, coordinate local lab tests, and check in regularly to support your recovery at home.",
   },
 ];
 

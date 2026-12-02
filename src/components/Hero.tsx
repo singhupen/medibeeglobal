@@ -26,7 +26,7 @@ export default function Hero({ onSubmitCase }: HeroProps) {
               </span>
               <CrossIcon size={16} />
               <span className="text-white text-xs sm:text-sm font-semibold tracking-wide">
-                Cambodia&apos;s Trusted India Medical Gateway
+                Your Trusted Global Medical Gateway
               </span>
             </div>
 
@@ -36,7 +36,7 @@ export default function Hero({ onSubmitCase }: HeroProps) {
             </h1>
 
             <p className="text-base sm:text-lg text-white/85 mb-8 max-w-xl mx-auto lg:mx-0 leading-relaxed font-normal">
-              We connect Cambodian patients with India&apos;s premier multi-specialty hospitals — making cross-border medical treatment transparent, cost-effective, and fully coordinated with dedicated Khmer and English case managers.
+              We connect patients with premier international multi-specialty hospitals worldwide — making cross-border medical treatment transparent, cost-effective, and fully coordinated with dedicated multilingual case managers.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-3.5 sm:gap-4 justify-center lg:justify-start">

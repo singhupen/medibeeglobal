@@ -21,12 +21,12 @@ export default function HomeCtaBanner({ onSubmitCase }: HomeCtaBannerProps) {
 
         {/* Heading */}
         <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight max-w-3xl mx-auto leading-tight mb-5">
-          Ready to Consult India&apos;s Top Medical Specialists?
+          Ready to Consult Top Global Medical Specialists?
         </h2>
 
         {/* Description */}
         <p className="text-base sm:text-lg text-white/80 max-w-2xl mx-auto leading-relaxed mb-8">
-          Send us your latest medical reports for a complimentary, confidential evaluation and transparent cost estimate directly from India&apos;s leading hospital boards.
+          Send us your latest medical reports for a complimentary, confidential evaluation and transparent cost estimate directly from leading international hospital boards.
         </p>
 
         {/* CTA Buttons */}

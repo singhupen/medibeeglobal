@@ -14,6 +14,7 @@ interface QuickLinkItem {
 const quickLinks: QuickLinkItem[] = [
   { label: 'Home', href: '/' },
   { label: 'About Us', href: '/about' },
+  { label: 'About Founder', href: '/about-founder' },
   { label: 'Doctors & Specialists', href: '/doctors' },
   { label: 'Partner Hospitals', href: '/hospitals' },
   { label: 'Treatments', href: '/specialties' },
@@ -98,7 +99,7 @@ export default function Footer({ onSubmitCase }: { onSubmitCase?: () => void }) 
                 />
               </div>
               <p className="text-white/60 text-sm leading-relaxed mb-6">
-                Our Vision, Your Care. A trusted medical tourism platform connecting Cambodian patients with India&apos;s leading accredited multi-specialty hospitals.
+                Our Vision, Your Care. A trusted international medical tourism platform connecting patients globally with leading accredited multi-specialty hospitals.
               </p>
 
               {/* Trust Badge */}

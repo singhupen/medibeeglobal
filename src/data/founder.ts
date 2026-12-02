@@ -1,0 +1,130 @@
+import { SOCIAL_LINKS } from '@/lib/config';
+import { themeConfig } from '@/lib/theme';
+
+export interface FounderSocials {
+  linkedin?: string;
+  twitter?: string;
+  facebook?: string;
+  instagram?: string;
+  website?: string;
+}
+
+export interface FounderContact {
+  phone?: string;
+  whatsapp?: string;
+  email?: string;
+  telegram?: string;
+  location?: string;
+}
+
+export interface Founder {
+  id: string;
+  name: string;
+  role: string;
+  tagline?: string;
+  badge?: string;
+  /** Path to image inside /public (e.g. '/founder/founder.jpg') or external URL */
+  image?: string;
+  shortBio: string;
+  fullBio?: string[];
+  quote?: string;
+  experience?: string;
+  education?: string;
+  languages?: string[];
+  expertise?: string[];
+  achievements?: string[];
+  contact?: FounderContact;
+  socials?: FounderSocials;
+}
+
+export interface FounderPillar {
+  title: string;
+  description: string;
+}
+
+export interface FounderPageContent {
+  badgeLabel: string;
+  heading: string;
+  headingHighlight: string;
+  subtitle: string;
+  pillarsHeading: string;
+  pillarsSubheading: string;
+  pillars: FounderPillar[];
+}
+
+export const founderPageContent: FounderPageContent = {
+  badgeLabel: 'Leadership & Vision',
+  heading: 'Meet the Visionary Behind',
+  headingHighlight: 'Medibeeglobal.',
+  subtitle:
+    'Guided by compassion, clinical transparency, and cross-border dedication—helping patients and families access trusted international medical care with clarity and dignity.',
+  pillarsHeading: 'Our Founding Principles',
+  pillarsSubheading:
+    'Every patient partnership is built on direct accountability, clear communication, and zero hidden margins.',
+  pillars: [
+    {
+      title: 'Patient-First Advocacy',
+      description:
+        'Every medical dossier is reviewed with personal attention so families receive honest clinical options rather than generic referrals.',
+    },
+    {
+      title: 'Direct Hospital Transparency',
+      description:
+        'Patients settle treatment costs directly with JCI & internationally accredited hospitals—no inflated bills or hidden broker fees.',
+    },
+    {
+      title: 'End-to-End Human Support',
+      description:
+        'From Khmer translation and medical visa support to airport welcome and post-return follow-ups, families are never left alone.',
+    },
+  ],
+};
+
+/**
+ * Dynamic Founders List
+ * - Add 1 entry for the Single Founder Spotlight layout.
+ * - Add 2+ entries to automatically switch to the Multi-Founder Leadership Grid.
+ */
+export const foundersData: Founder[] = [
+  {
+    id: 'nhean-saroem',
+    name: 'NHEAN SAROEM',
+    role: 'Director, Medibeeglobal',
+    tagline: 'Building a trusted global healthcare bridge',
+    badge: 'Director & Leadership',
+    image: '/founder/Nhean-Saroem.jpeg',
+    shortBio:
+      'Medibeeglobal was established with a clear purpose: to remove confusion, language barriers, and hidden costs for patients and families seeking life-saving specialty treatment internationally.',
+    fullBio: [
+      'After witnessing how difficult it can be for patients to navigate overseas hospital selections, medical visa paperwork, and post-surgical follow-ups alone, our leadership set out to create a single, dependable point of coordination connecting patients with premier accredited hospitals globally.',
+      'Working closely with senior international specialists alongside our dedicated multilingual care team, Medibeeglobal ensures every family receives clear treatment estimates, verified doctor opinions, and compassionate accompaniment at every step.',
+    ],
+    quote:
+      'When a family is facing a critical health decision abroad, they deserve clarity, honesty, and someone standing beside them from the very first call until full recovery back home.',
+    experience: 'Cross-Border Healthcare & Patient Advocacy',
+    education: 'International Healthcare Coordination & Management',
+    languages: ['English', 'Khmer'],
+    expertise: [
+      'Cross-Border Medical Coordination',
+      'JCI Hospital Partnerships',
+      'Transparent Treatment Planning',
+      'Patient & Family Advocacy',
+    ],
+    achievements: [
+      'Established direct coordination channels with premier JCI & internationally accredited hospitals',
+      'Championed 100% direct hospital billing with zero middleman markups for international patients',
+      'Built an end-to-end support network covering medical visas, travel, multilingual translation & tele-follow-up',
+    ],
+    contact: {
+      phone: '(+855)10 707 404',
+      whatsapp: '(+855)10 707 404',
+      email: themeConfig.brand.contact.email,
+      location: 'Phnom Penh, Cambodia & Global Partner Network',
+    },
+    socials: {
+      linkedin: SOCIAL_LINKS.linkedin || undefined,
+      facebook: SOCIAL_LINKS.facebook || undefined,
+      instagram: SOCIAL_LINKS.instagram || undefined,
+    },
+  },
+];

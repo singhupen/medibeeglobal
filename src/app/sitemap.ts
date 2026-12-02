@@ -5,6 +5,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages = [
     '',          // homepage
     '/about',
+    '/about-founder',
     '/services',
     '/specialties',
     '/hospitals',
