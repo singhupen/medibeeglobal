@@ -192,7 +192,7 @@ export default function PartnerHospitals() {
           {/* Badge */}
           <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-4 py-1.5 mb-5 text-xs sm:text-sm font-medium text-white/90">
             <CrossIcon size={16} />
-            <span>Accredited Network • 10 Quaternary Center Partners</span>
+            <span>Accredited Network • {hospitalList.length} Quaternary Center Partners</span>
           </div>
 
           {/* Heading */}
@@ -208,7 +208,7 @@ export default function PartnerHospitals() {
           {/* Full-Width Stats & Trust Bar */}
           <div className="w-full max-w-4xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 p-4 rounded-2xl bg-white/10 backdrop-blur-sm border border-white/20 shadow-card">
             <div className="p-3 text-center">
-              <span className="block text-2xl sm:text-3xl font-black text-white">10</span>
+              <span className="block text-2xl sm:text-3xl font-black text-white">{hospitalList.length}</span>
               <span className="text-xs text-white/80 font-medium">Flagship Hubs</span>
             </div>
             <div className="p-3 text-center border-l border-white/20">

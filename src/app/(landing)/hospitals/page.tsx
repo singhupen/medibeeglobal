@@ -6,7 +6,7 @@ import { SITE_URL } from '@/lib/config';
 export const metadata: Metadata = {
   title: 'Partner Hospitals in India for Cambodian Patients — Medibeeglobal Network',
   description:
-    'View Medibeeglobal partner hospitals across India: Medanta, Gleneagles, Apollo, Fortis, Max, HCG, Kokilaben, Artemis, Rainbow Children\u2019s, and Wockhardt. All hospitals are JCI-accredited with international patient care departments.',
+    'View Medibeeglobal partner hospitals across India: Medanta, Gleneagles, Apollo, Fortis, Max, HCG, Kokilaben, Artemis, Park Hospital Gurugram, Manipal Hospital Gurugram, Rainbow Children\u2019s, and Wockhardt. Accredited hospitals with international patient care departments.',
   keywords: [
     'partner hospitals India Cambodia',
     'JCI accredited hospitals India',
@@ -14,6 +14,8 @@ export const metadata: Metadata = {
     'Fortis Healthcare Cambodia patients',
     'Medanta hospital Cambodia',
     'Max Hospital India Cambodia',
+    'Park Hospital Gurugram',
+    'Manipal Hospital Gurugram',
     'Kokilaben hospital India',
     'HCG cancer hospital India',
     'Rainbow Children hospital India',
@@ -26,7 +28,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Partner Hospitals in India for Cambodian Patients — Medibeeglobal Network',
     description:
-      'Medibeeglobal partners with 10+ JCI-accredited hospitals across India: Apollo, Fortis, Medanta, Max, Kokilaben, HCG, Gleneagles, Rainbow, and Wockhardt.',
+      'Medibeeglobal partners with 12+ accredited hospitals across India: Apollo, Fortis, Medanta, Max, Artemis, Park Hospital, Manipal Hospital, Kokilaben, HCG, Gleneagles, Rainbow, and Wockhardt.',
     url: '/hospitals',
     images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Partner Hospitals India Medibeeglobal' }],
   },
@@ -34,7 +36,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Partner Hospitals in India for Cambodian Patients — Medibeeglobal Network',
     description:
-      '10+ JCI-accredited partner hospitals in India for Cambodian patients: Apollo, Fortis, Medanta, Max, and more.',
+      '12+ accredited partner hospitals in India for Cambodian patients: Apollo, Fortis, Medanta, Max, Park Hospital, Manipal Hospital, and more.',
     images: ['/og-image.png'],
   },
 };
