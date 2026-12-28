@@ -182,6 +182,48 @@ export const hospitalList: Hospital[] = [
     beds: '350 Beds',
     highlights: ['21-Storey Digital Hospital', 'Harvard Medical Affiliation', 'Intelligent ICU & Tele-monitoring'],
   },
+  {
+    id: 'park-hospital-gurugram',
+    name: 'Park Hospital, Gurugram',
+    city: 'Gurugram',
+    location: 'Sector 47, Sohna Road, Gurugram, Delhi NCR, India',
+    tags: ['Cardiac', 'Neurology', 'Cancer', 'Robotic Surgery'],
+    images: [
+      '/Asset/park-1.png',
+      '/Asset/park-2.jpg',
+      '/Asset/park-3.jpg',
+    ],
+    description:
+      'A prominent NABH & NABL accredited tertiary multi-specialty hospital in Gurugram offering comprehensive cardiac sciences, neurosciences, oncology, orthopedics, renal care, and robotic surgical interventions.',
+    accreditations: ['NABH', 'NABL'],
+    beds: '250+ Beds',
+    highlights: [
+      '65+ Critical Care & ICU Beds',
+      'Robotic & Minimal Access Surgery',
+      '24x7 Cardiac & Trauma Emergency',
+    ],
+  },
+  {
+    id: 'manipal-hospital-gurugram',
+    name: 'Manipal Hospital, Gurugram',
+    city: 'Gurugram',
+    location: 'Palam Vihar, Gurugram, Delhi NCR, India',
+    tags: ['Cardiac', 'Cancer', 'Orthopaedics', 'Neurology'],
+    images: [
+      '/Asset/manipal-1.jpg',
+      '/Asset/manipal-2.jpg',
+      '/Asset/manipal-3.jpg',
+    ],
+    description:
+      'Located in Palam Vihar, Gurugram, Manipal Hospital is an NABH & NABL accredited multi-specialty facility delivering expert cardiology, oncology, orthopedic joint replacement, neurosurgery, renal sciences, and 24/7 critical care.',
+    accreditations: ['NABH', 'NABL'],
+    beds: '100+ Beds',
+    highlights: [
+      'Advanced Cardiac Cath Lab & ICUs',
+      'Dedicated Joint & Spine Clinic',
+      '24x7 Emergency & NICU Care',
+    ],
+  },
 ];
 
 // Alias for backward compatibility
